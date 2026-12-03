@@ -1,0 +1,389 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #fffaf0;
+    color: #432719;
+}
+
+/* Header */
+
+header {
+    background-color: #4b2417;
+    color: #f5d98b;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #d4af37;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #432719;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Home */
+
+.hero {
+    background-color: #f3e4c5;
+    padding: 50px 7%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #8b5a2b;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.hero img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #8b5a2b;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #d4af37;
+    color: #432719;
+}
+
+/* Common Sections */
+
+section {
+    padding: 55px 7%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #8b5a2b;
+    margin-bottom: 35px;
+}
+
+/* About */
+
+.about-box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-box img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-box p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Categories */
+
+.categories {
+    background-color: #f5ead5;
+}
+
+.category-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.category-box div {
+    background-color: white;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #d8c5a5;
+}
+
+.category-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Jewellery Products */
+
+.subtitle {
+    text-align: center;
+    font-size: 17px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.product {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #d8c5a5;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    color: #8b5a2b;
+}
+
+.product h4 {
+    color: #a83232;
+    font-size: 20px;
+}
+
+/* Offers */
+
+.offer {
+    background: linear-gradient(120deg, #4b2417, #9c6335);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.offer h2 {
+    color: #f5d98b;
+}
+
+.offer h3 {
+    font-size: 25px;
+}
+
+/* Why Choose Us */
+
+.choose {
+    background-color: #f5ead5;
+}
+
+.choose-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.choose-container div {
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #d8c5a5;
+}
+
+.choose-container h3 {
+    color: #8b5a2b;
+}
+
+/* Reviews */
+
+.review-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.review-box div {
+    background-color: #f3e4c5;
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.review-box p {
+    line-height: 1.6;
+}
+
+.review-box p:first-of-type {
+    color: #d4af37;
+    font-size: 22px;
+}
+
+/* Contact */
+
+.contact-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.contact-box div {
+    flex: 1;
+    min-width: 250px;
+}
+
+.contact-box p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #c9a66b;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #d4af37;
+    color: #432719;
+}
+
+/* Footer */
+
+footer {
+    background-color: #4b2417;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: #f5d98b;
+}
+
+footer a {
+    color: #f5d98b;
+    text-decoration: none;
+    margin: 8px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .about-box {
+        flex-direction: column;
+    }
+
+    .about-box img {
+        width: 100%;
+    }
+
+    .contact-box {
+        flex-direction: column;
+    }
+}
